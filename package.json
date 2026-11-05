@@ -1,0 +1,9 @@
+{
+  "name": "nimantran-studio-phase2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {"start": "node server.mjs"},
+  "description": "Original local invitation SaaS prototype with SQLite accounts, guest RSVP, and live editor"
+}
